@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    padding-top: 20px;
+    padding-right: 100px;
+    padding-left: 100px;
+    background-image:url(img/starbucks-bloomberg.avif);
+    background-size: cover;
+}
+
+
+.conteudo {
+    width: 100%; /* LARGURA */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.caixa-texto {
+    width: 600px;
+}
+
+h1 {
+    color: #ffffff; /* Cor do texto */
+    font-size: 60px; /* Tamanho do texto */
+    font-weight: bold; /* Grossura do texto*/
+}
+
+span {
+    color: #017143;
+    font-size: 70px;
+    font-weight: 900;
+}
+
+p {
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: 400;
+}
+
+button {
+    background: #017143;/* background -> fundo do elemento */
+    color: white;/* cor do texto */
+    border-radius: 40px;/* arredondamento da borda */
+    border: none;/* borda do elemento */
+    cursor: pointer;/* cursor do mouse */
+    padding: 10px; /* espaçamento interno */
+    margin-top: 20px;/* Cria uma margem  */
+    transition: 0.5s;
+}
+
+button:hover{
+    background-color: #018950;
+}
+
+.copo1 {
+    width: 340px;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 250px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+}
+
+.botao-menu {
+    width: 60px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.botao-menu:hover {
+    transform: translateY(-30px);
+}
+
+
+.circulo {
+    background: #017143;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    clip-path: circle(600px at right 800px);
+    z-index: -1;
+}
